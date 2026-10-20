@@ -1,0 +1,6 @@
+ticker,avg_core_%,peak_%,latest_%,drop_from_peak_pp,volatility_pp,avg_gap_vs_median_pp,avg_charge_%rev,avg_tax_benefit_%rev
+COLM,9.5,13.8,6.3,-7.5,3.2,-2.0,0.5,0.0
+CROX,22.1,29.5,22.0,-7.6,6.5,10.6,2.9,1.6
+DECK,20.0,23.6,23.1,-0.6,2.9,8.5,0.0,0.0
+NKE,11.2,15.6,8.2,-7.4,3.1,-0.3,0.0,0.0
+UAA,2.7,9.1,-0.7,-9.8,4.0,-8.8,2.6,0.3

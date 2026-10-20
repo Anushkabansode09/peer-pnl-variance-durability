@@ -1,0 +1,44 @@
+=== BRIDGE WITH TAX SPLIT ($ millions) ===
+ticker  year  change_in_NI              main_driver  main_$  main_%_of_change  Tax on profit change  Tax rate / one-off tax_split              note
+  COLM  2020        -222.5            SG&A leverage  -147.3              66.0                  49.2                -5.7     split                  
+  COLM  2021         246.1            SG&A leverage   171.3              70.0                 -70.5                 4.6     split                  
+  COLM  2022         -42.7             Gross margin   -75.6             177.0                  11.7                -0.2     split                  
+  COLM  2023         -60.0            SG&A leverage  -103.2             172.0                  15.4                -4.2     split                  
+  COLM  2024         -28.1            SG&A leverage   -75.8             269.0                   6.4                -6.5     split                  
+  COLM  2025         -46.0            SG&A leverage   -46.3             100.0                  17.2                 5.3     split                  
+  CROX  2020         193.4       Tax rate / one-off   105.7              55.0                   0.0               105.7    lumped                  
+  CROX  2021         412.8             Gross margin   168.4              41.0                   0.0               -44.0    lumped                  
+  CROX  2022        -185.5             Gross margin  -322.1             174.0                   0.0              -240.2    lumped                  
+  CROX  2023         252.4             Gross margin   136.6              54.0                 -39.2               133.8     split                  
+  CROX  2024         157.5       Tax rate / one-off   123.2              78.0                   0.0               123.2    lumped                  
+  CROX  2025       -1031.3 Impairment/restructuring  -714.0              69.0                   0.0              -193.7    lumped                  
+  DECK  2020         106.4           Revenue growth    65.5              62.0                 -30.5               -23.7     split                  
+  DECK  2021          69.4           Revenue growth   119.8             173.0                 -15.0                21.2     split                  
+  DECK  2022          64.9           Revenue growth    85.5             132.0                 -20.2               -16.3     split                  
+  DECK  2023         242.7             Gross margin   227.7              94.0                 -70.1                -0.0     split                  
+  DECK  2024         206.5           Revenue growth   151.0              73.0                 -59.2                 1.4     split                  
+  DECK  2025          58.0           Revenue growth   115.1             199.0                 -18.5                -6.6     split                  
+   NKE  2020        3188.0            SG&A leverage  2604.9              82.0                -454.9              -131.1     split                  
+   NKE  2021         319.0             Gross margin   543.5             170.0                   1.4               327.6     split                  
+   NKE  2022        -976.0             Gross margin -1259.5             129.0                  40.9              -566.9     split                  
+   NKE  2023         630.0             Gross margin   531.9              84.0                 -91.0               222.0     split                  
+   NKE  2024       -2481.0            SG&A leverage -1142.7              46.0                 420.1               -86.1     split                  
+   NKE  2025        -111.0       Tax rate / one-off  -123.4             111.0                  -2.6              -123.4     split                  
+   UAA  2020        -641.3 Impairment/restructuring  -601.6              94.0                   0.0                20.6    lumped                  
+   UAA  2021         900.2 Impairment/restructuring   561.1              62.0                   0.0                19.2    lumped                  
+   UAA  2022          23.5       Tax rate / one-off   138.8             592.0                   0.0               138.8    lumped not like-for-like
+   UAA  2023        -142.4       Tax rate / one-off  -138.7              97.0                   0.0              -138.7    lumped                  
+   UAA  2024        -433.3            SG&A leverage  -427.8              99.0                   0.0                32.9    lumped                  
+   UAA  2025        -294.4       Tax rate / one-off  -297.6             101.0                   0.0              -297.6    lumped                  
+
+=== GROSS MOVEMENT: sum of |yearly effect| as % of average revenue ===
+(a one-year charge counts twice: the hit and the rebound)
+        Revenue growth  Gross margin  SG&A leverage  Impairment/restructuring  Interest  Other items  Tax on profit change  Tax rate / one-off
+ticker                                                                                                                                        
+COLM               5.2           6.9           17.1                       4.2       1.4          0.5                   5.3                 0.8
+CROX              23.5          27.9           20.5                      26.5       7.8          0.8                   1.3                28.6
+DECK              17.5          14.0            5.6                       0.0       1.9          0.4                   5.7                 1.8
+NKE                4.8           8.4           11.2                       0.0       1.5          1.4                   2.2                 3.1
+UAA                1.8          15.0           27.9                      25.1       2.0         10.5                   0.0                12.2
+
+Largest bridge error in dollars: 0.0000

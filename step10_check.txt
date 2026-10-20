@@ -1,0 +1,24 @@
+=== METRIC SCORES (0 = worst of the five, 100 = best) ===
+        Level (avg core margin)  Current (latest margin)  Resilience (drop from peak)  Stability (volatility)  Earnings quality (one-offs)
+ticker                                                                                                                                    
+COLM                         35                       29                           25                      92                           89
+CROX                        100                       95                           24                       0                            0
+DECK                         89                      100                          100                     100                          100
+NKE                          44                       37                           26                      94                          100
+UAA                           0                        0                            0                      69                           36
+
+=== RANKING UNDER DIFFERENT WEIGHTS ===
+My base weights    1.DECK(97)  2.NKE(58)  3.COLM(51)  4.CROX(49)  5.UAA(16)
+Equal weights      1.DECK(98)  2.NKE(60)  3.COLM(54)  4.CROX(44)  5.UAA(21)
+Quality-heavy      1.DECK(99)  2.NKE(80)  3.COLM(71)  4.UAA(28)  5.CROX(22)
+Level-heavy        1.DECK(95)  2.CROX(68)  3.NKE(51)  4.COLM(44)  5.UAA(11)
+Resilience-heavy   1.DECK(99)  2.NKE(45)  3.CROX(45)  4.COLM(40)  5.UAA(11)
+
+=== 10,000 RANDOM WEIGHTINGS ===
+        pct_ranked_1st  pct_top_2  pct_last  avg_rank
+ticker                                               
+DECK              99.9      100.0       0.0       1.0
+NKE                0.0       70.4       0.0       2.3
+COLM               0.0        0.0       0.0       3.4
+CROX               0.1       29.6      22.1       3.6
+UAA                0.0        0.0      77.9       4.8
