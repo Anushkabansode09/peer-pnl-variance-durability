@@ -1,0 +1,95 @@
+=== q1_core_margin_yoy ===
+ticker  year  core_margin  change_pp
+  COLM  2019         12.5        NaN
+  COLM  2020          5.7       -6.8
+  COLM  2021         13.8        8.1
+  COLM  2022         11.7       -2.1
+  COLM  2023          9.0       -2.7
+  COLM  2024          7.3       -1.7
+  COLM  2025          6.3       -1.0
+  CROX  2019         10.5        NaN
+  CROX  2020         17.0        6.5
+  CROX  2021         29.5       12.6
+  CROX  2022         23.9       -5.6
+  CROX  2023         26.4        2.5
+  CROX  2024         25.5       -0.9
+  CROX  2025         22.0       -3.5
+  DECK  2019         15.9        NaN
+  DECK  2020         19.8        4.0
+  DECK  2021         17.9       -1.9
+  DECK  2022         18.0        0.1
+  DECK  2023         21.6        3.6
+  DECK  2024         23.6        2.0
+  DECK  2025         23.1       -0.6
+   NKE  2019          8.3        NaN
+   NKE  2020         15.6        7.2
+   NKE  2021         14.3       -1.3
+   NKE  2022         11.5       -2.7
+   NKE  2023         12.3        0.7
+   NKE  2024          8.0       -4.3
+   NKE  2025          8.2        0.2
+   UAA  2019          4.5        NaN
+   UAA  2020         -0.3       -4.8
+   UAA  2021          9.1        9.3
+   UAA  2022          4.5       -4.6
+   UAA  2023          4.0       -0.4
+   UAA  2024         -2.5       -6.5
+   UAA  2025         -0.7        1.8
+
+=== q2_rank_within_year ===
+ year ticker  core_margin  rank_in_year
+ 2019   DECK         15.9             1
+ 2019   COLM         12.5             2
+ 2019   CROX         10.5             3
+ 2019    NKE          8.3             4
+ 2019    UAA          4.5             5
+ 2020   DECK         19.8             1
+ 2020   CROX         17.0             2
+ 2020    NKE         15.6             3
+ 2020   COLM          5.7             4
+ 2020    UAA         -0.3             5
+ 2021   CROX         29.5             1
+ 2021   DECK         17.9             2
+ 2021    NKE         14.3             3
+ 2021   COLM         13.8             4
+ 2021    UAA          9.1             5
+ 2022   CROX         23.9             1
+ 2022   DECK         18.0             2
+ 2022   COLM         11.7             3
+ 2022    NKE         11.5             4
+ 2022    UAA          4.5             5
+ 2023   CROX         26.4             1
+ 2023   DECK         21.6             2
+ 2023    NKE         12.3             3
+ 2023   COLM          9.0             4
+ 2023    UAA          4.0             5
+ 2024   CROX         25.5             1
+ 2024   DECK         23.6             2
+ 2024    NKE          8.0             3
+ 2024   COLM          7.3             4
+ 2024    UAA         -2.5             5
+ 2025   DECK         23.1             1
+ 2025   CROX         22.0             2
+ 2025    NKE          8.2             3
+ 2025   COLM          6.3             4
+ 2025    UAA         -0.7             5
+
+=== q3_drop_from_peak ===
+ticker  peak  latest  drop_pp
+  DECK  23.6    23.1     -0.6
+   NKE  15.6     8.2     -7.4
+  COLM  13.8     6.3     -7.5
+  CROX  29.5    22.0     -7.6
+   UAA   9.1    -0.7     -9.8
+
+=== q4_one_off_years ===
+ticker  year  impairment_pct_rev  tax_rate_pct  pretax_musd  tax_musd
+  CROX  2019                 0.0          -0.1        119.3      -0.2
+  CROX  2020                 1.5         -51.2        207.0    -105.9
+  CROX  2021                 0.0          -9.3        663.8     -61.8
+  CROX  2024                 0.6          -4.3        910.6     -39.5
+  CROX  2025                18.3         211.3         73.0     154.2
+   UAA  2020                13.4         -10.0       -492.5      49.4
+   UAA  2022                 0.0         -40.6        267.9    -108.6
+   UAA  2024                 1.1           1.4       -204.8      -2.9
+   UAA  2025                 2.6        -146.9       -200.7     294.8
