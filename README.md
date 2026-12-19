@@ -56,7 +56,26 @@ Core margin = (revenue - COGS - SG&A) / revenue.
 | `step10_check.txt`, `step12_check.txt` | Check outputs |
 | `data_quality_log.md` | Every adjustment, what was verified against filings, and what is still open |
 
-To reproduce: run the step scripts in order (TODO: list script names and order), for example `py step12.py`.
+## How to reproduce
+
+Python 3.13 on Windows. Run from the project folder, in this order:
+
+```
+py download_data.py   # downloads raw/*.json from SEC EDGAR
+py build_pnl_v2.py    # writes pnl_standardized.csv
+py bridge.py          # writes commonsize.csv (also writes bridge.csv, superseded by bridge2.csv)
+py bridge2.py         # writes bridge2.csv and durability_inputs.csv
+py score.py           # durability score and weighting tests (printed)
+py charts.py          # writes both charts and cumulative_drivers.csv
+py step12.py          # writes bridge3.csv (tax split)
+py step13.py          # writes tax_rates.csv
+py sql_layer.py       # loads pnl_standardized.csv into a SQLite database (pnl.db) and runs the SQL queries
+py dashboard_data.py  # writes the dashboard input tables into the dashboard folder
+```
+
+`pnl.db` is created when you run `sql_layer.py` and is not stored in the repo.
+
+Exploration scripts, not needed to reproduce: `inventory.py`, `find_tags.py`, `check_charges.py`, and `build_pnl.py` (superseded by `build_pnl_v2.py`).
 
 ## Limitations
 
